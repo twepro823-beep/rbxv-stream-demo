@@ -1,0 +1,4133 @@
+{
+  "version": 3,
+  "codec": "RBXV_RGB565_BLOCK_XOR_ZSTD",
+  "width": 480,
+  "height": 360,
+  "fps": 24,
+  "chunkFrames": 8,
+  "deadzone": 6,
+  "blockSize": 16,
+  "blocksX": 30,
+  "blocksY": 23,
+  "totalBlocks": 690,
+  "frameStride": 346290,
+  "totalFrames": 3644,
+  "duration": 151.83333333333334,
+  "chunkCount": 456,
+  "frameBytesRgba": 691200,
+  "frameBytes565": 345600,
+  "stats": {
+    "totalRawRgbaBytes": 2518732800,
+    "totalCompressedBytes": 213421886,
+    "totalB64Bytes": 284563136,
+    "compressionRatio": 11.8,
+    "avgBitrateKbps": 11245.1,
+    "avgChunkKb": 457.1
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "file": "chunks/chunk_0000.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1027875,
+      "b64Bytes": 1370500
+    },
+    {
+      "index": 1,
+      "file": "chunks/chunk_0001.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1023910,
+      "b64Bytes": 1365216
+    },
+    {
+      "index": 2,
+      "file": "chunks/chunk_0002.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 887371,
+      "b64Bytes": 1183164
+    },
+    {
+      "index": 3,
+      "file": "chunks/chunk_0003.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 795501,
+      "b64Bytes": 1060668
+    },
+    {
+      "index": 4,
+      "file": "chunks/chunk_0004.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 779566,
+      "b64Bytes": 1039424
+    },
+    {
+      "index": 5,
+      "file": "chunks/chunk_0005.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 609239,
+      "b64Bytes": 812320
+    },
+    {
+      "index": 6,
+      "file": "chunks/chunk_0006.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 751187,
+      "b64Bytes": 1001584
+    },
+    {
+      "index": 7,
+      "file": "chunks/chunk_0007.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 859853,
+      "b64Bytes": 1146472
+    },
+    {
+      "index": 8,
+      "file": "chunks/chunk_0008.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 967046,
+      "b64Bytes": 1289396
+    },
+    {
+      "index": 9,
+      "file": "chunks/chunk_0009.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 771051,
+      "b64Bytes": 1028068
+    },
+    {
+      "index": 10,
+      "file": "chunks/chunk_0010.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 603739,
+      "b64Bytes": 804988
+    },
+    {
+      "index": 11,
+      "file": "chunks/chunk_0011.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 606208,
+      "b64Bytes": 808280
+    },
+    {
+      "index": 12,
+      "file": "chunks/chunk_0012.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 687566,
+      "b64Bytes": 916756
+    },
+    {
+      "index": 13,
+      "file": "chunks/chunk_0013.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 550548,
+      "b64Bytes": 734064
+    },
+    {
+      "index": 14,
+      "file": "chunks/chunk_0014.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 610966,
+      "b64Bytes": 814624
+    },
+    {
+      "index": 15,
+      "file": "chunks/chunk_0015.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 894918,
+      "b64Bytes": 1193224
+    },
+    {
+      "index": 16,
+      "file": "chunks/chunk_0016.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 714880,
+      "b64Bytes": 953176
+    },
+    {
+      "index": 17,
+      "file": "chunks/chunk_0017.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 752308,
+      "b64Bytes": 1003080
+    },
+    {
+      "index": 18,
+      "file": "chunks/chunk_0018.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 776753,
+      "b64Bytes": 1035672
+    },
+    {
+      "index": 19,
+      "file": "chunks/chunk_0019.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 861406,
+      "b64Bytes": 1148544
+    },
+    {
+      "index": 20,
+      "file": "chunks/chunk_0020.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 973572,
+      "b64Bytes": 1298096
+    },
+    {
+      "index": 21,
+      "file": "chunks/chunk_0021.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 963571,
+      "b64Bytes": 1284764
+    },
+    {
+      "index": 22,
+      "file": "chunks/chunk_0022.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 900145,
+      "b64Bytes": 1200196
+    },
+    {
+      "index": 23,
+      "file": "chunks/chunk_0023.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1055175,
+      "b64Bytes": 1406900
+    },
+    {
+      "index": 24,
+      "file": "chunks/chunk_0024.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 806270,
+      "b64Bytes": 1075028
+    },
+    {
+      "index": 25,
+      "file": "chunks/chunk_0025.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 674604,
+      "b64Bytes": 899472
+    },
+    {
+      "index": 26,
+      "file": "chunks/chunk_0026.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 572225,
+      "b64Bytes": 762968
+    },
+    {
+      "index": 27,
+      "file": "chunks/chunk_0027.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 544156,
+      "b64Bytes": 725544
+    },
+    {
+      "index": 28,
+      "file": "chunks/chunk_0028.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 614104,
+      "b64Bytes": 818808
+    },
+    {
+      "index": 29,
+      "file": "chunks/chunk_0029.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 849130,
+      "b64Bytes": 1132176
+    },
+    {
+      "index": 30,
+      "file": "chunks/chunk_0030.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 980757,
+      "b64Bytes": 1307676
+    },
+    {
+      "index": 31,
+      "file": "chunks/chunk_0031.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1005099,
+      "b64Bytes": 1340132
+    },
+    {
+      "index": 32,
+      "file": "chunks/chunk_0032.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 946987,
+      "b64Bytes": 1262652
+    },
+    {
+      "index": 33,
+      "file": "chunks/chunk_0033.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 981982,
+      "b64Bytes": 1309312
+    },
+    {
+      "index": 34,
+      "file": "chunks/chunk_0034.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 712531,
+      "b64Bytes": 950044
+    },
+    {
+      "index": 35,
+      "file": "chunks/chunk_0035.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 709159,
+      "b64Bytes": 945548
+    },
+    {
+      "index": 36,
+      "file": "chunks/chunk_0036.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 806662,
+      "b64Bytes": 1075552
+    },
+    {
+      "index": 37,
+      "file": "chunks/chunk_0037.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 811716,
+      "b64Bytes": 1082288
+    },
+    {
+      "index": 38,
+      "file": "chunks/chunk_0038.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 645777,
+      "b64Bytes": 861036
+    },
+    {
+      "index": 39,
+      "file": "chunks/chunk_0039.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 639728,
+      "b64Bytes": 852972
+    },
+    {
+      "index": 40,
+      "file": "chunks/chunk_0040.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 227717,
+      "b64Bytes": 303624
+    },
+    {
+      "index": 41,
+      "file": "chunks/chunk_0041.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 235723,
+      "b64Bytes": 314300
+    },
+    {
+      "index": 42,
+      "file": "chunks/chunk_0042.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1060356,
+      "b64Bytes": 1413808
+    },
+    {
+      "index": 43,
+      "file": "chunks/chunk_0043.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 689323,
+      "b64Bytes": 919100
+    },
+    {
+      "index": 44,
+      "file": "chunks/chunk_0044.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 674554,
+      "b64Bytes": 899408
+    },
+    {
+      "index": 45,
+      "file": "chunks/chunk_0045.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 373372,
+      "b64Bytes": 497832
+    },
+    {
+      "index": 46,
+      "file": "chunks/chunk_0046.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 666997,
+      "b64Bytes": 889332
+    },
+    {
+      "index": 47,
+      "file": "chunks/chunk_0047.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 456502,
+      "b64Bytes": 608672
+    },
+    {
+      "index": 48,
+      "file": "chunks/chunk_0048.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 535747,
+      "b64Bytes": 714332
+    },
+    {
+      "index": 49,
+      "file": "chunks/chunk_0049.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 450214,
+      "b64Bytes": 600288
+    },
+    {
+      "index": 50,
+      "file": "chunks/chunk_0050.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 598347,
+      "b64Bytes": 797796
+    },
+    {
+      "index": 51,
+      "file": "chunks/chunk_0051.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 679016,
+      "b64Bytes": 905356
+    },
+    {
+      "index": 52,
+      "file": "chunks/chunk_0052.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1113175,
+      "b64Bytes": 1484236
+    },
+    {
+      "index": 53,
+      "file": "chunks/chunk_0053.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1576143,
+      "b64Bytes": 2101524
+    },
+    {
+      "index": 54,
+      "file": "chunks/chunk_0054.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1447289,
+      "b64Bytes": 1929720
+    },
+    {
+      "index": 55,
+      "file": "chunks/chunk_0055.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1371336,
+      "b64Bytes": 1828448
+    },
+    {
+      "index": 56,
+      "file": "chunks/chunk_0056.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 808899,
+      "b64Bytes": 1078532
+    },
+    {
+      "index": 57,
+      "file": "chunks/chunk_0057.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 691590,
+      "b64Bytes": 922120
+    },
+    {
+      "index": 58,
+      "file": "chunks/chunk_0058.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 820751,
+      "b64Bytes": 1094336
+    },
+    {
+      "index": 59,
+      "file": "chunks/chunk_0059.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 623417,
+      "b64Bytes": 831224
+    },
+    {
+      "index": 60,
+      "file": "chunks/chunk_0060.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 849231,
+      "b64Bytes": 1132308
+    },
+    {
+      "index": 61,
+      "file": "chunks/chunk_0061.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 722457,
+      "b64Bytes": 963276
+    },
+    {
+      "index": 62,
+      "file": "chunks/chunk_0062.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 476612,
+      "b64Bytes": 635484
+    },
+    {
+      "index": 63,
+      "file": "chunks/chunk_0063.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 485893,
+      "b64Bytes": 647860
+    },
+    {
+      "index": 64,
+      "file": "chunks/chunk_0064.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 551052,
+      "b64Bytes": 734736
+    },
+    {
+      "index": 65,
+      "file": "chunks/chunk_0065.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 553316,
+      "b64Bytes": 737756
+    },
+    {
+      "index": 66,
+      "file": "chunks/chunk_0066.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 516356,
+      "b64Bytes": 688476
+    },
+    {
+      "index": 67,
+      "file": "chunks/chunk_0067.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 742673,
+      "b64Bytes": 990232
+    },
+    {
+      "index": 68,
+      "file": "chunks/chunk_0068.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 719429,
+      "b64Bytes": 959240
+    },
+    {
+      "index": 69,
+      "file": "chunks/chunk_0069.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 752874,
+      "b64Bytes": 1003832
+    },
+    {
+      "index": 70,
+      "file": "chunks/chunk_0070.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 474660,
+      "b64Bytes": 632880
+    },
+    {
+      "index": 71,
+      "file": "chunks/chunk_0071.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 551395,
+      "b64Bytes": 735196
+    },
+    {
+      "index": 72,
+      "file": "chunks/chunk_0072.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1043896,
+      "b64Bytes": 1391864
+    },
+    {
+      "index": 73,
+      "file": "chunks/chunk_0073.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1004698,
+      "b64Bytes": 1339600
+    },
+    {
+      "index": 74,
+      "file": "chunks/chunk_0074.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 971378,
+      "b64Bytes": 1295172
+    },
+    {
+      "index": 75,
+      "file": "chunks/chunk_0075.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1013255,
+      "b64Bytes": 1351008
+    },
+    {
+      "index": 76,
+      "file": "chunks/chunk_0076.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1000806,
+      "b64Bytes": 1334408
+    },
+    {
+      "index": 77,
+      "file": "chunks/chunk_0077.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1015719,
+      "b64Bytes": 1354292
+    },
+    {
+      "index": 78,
+      "file": "chunks/chunk_0078.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1087291,
+      "b64Bytes": 1449724
+    },
+    {
+      "index": 79,
+      "file": "chunks/chunk_0079.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 987172,
+      "b64Bytes": 1316232
+    },
+    {
+      "index": 80,
+      "file": "chunks/chunk_0080.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 811747,
+      "b64Bytes": 1082332
+    },
+    {
+      "index": 81,
+      "file": "chunks/chunk_0081.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 774351,
+      "b64Bytes": 1032468
+    },
+    {
+      "index": 82,
+      "file": "chunks/chunk_0082.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 783562,
+      "b64Bytes": 1044752
+    },
+    {
+      "index": 83,
+      "file": "chunks/chunk_0083.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 724555,
+      "b64Bytes": 966076
+    },
+    {
+      "index": 84,
+      "file": "chunks/chunk_0084.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 689816,
+      "b64Bytes": 919756
+    },
+    {
+      "index": 85,
+      "file": "chunks/chunk_0085.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 540495,
+      "b64Bytes": 720660
+    },
+    {
+      "index": 86,
+      "file": "chunks/chunk_0086.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 587218,
+      "b64Bytes": 782960
+    },
+    {
+      "index": 87,
+      "file": "chunks/chunk_0087.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 693773,
+      "b64Bytes": 925032
+    },
+    {
+      "index": 88,
+      "file": "chunks/chunk_0088.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 628077,
+      "b64Bytes": 837436
+    },
+    {
+      "index": 89,
+      "file": "chunks/chunk_0089.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 639881,
+      "b64Bytes": 853176
+    },
+    {
+      "index": 90,
+      "file": "chunks/chunk_0090.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 744879,
+      "b64Bytes": 993172
+    },
+    {
+      "index": 91,
+      "file": "chunks/chunk_0091.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 565748,
+      "b64Bytes": 754332
+    },
+    {
+      "index": 92,
+      "file": "chunks/chunk_0092.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 805791,
+      "b64Bytes": 1074388
+    },
+    {
+      "index": 93,
+      "file": "chunks/chunk_0093.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 979990,
+      "b64Bytes": 1306656
+    },
+    {
+      "index": 94,
+      "file": "chunks/chunk_0094.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 844526,
+      "b64Bytes": 1126036
+    },
+    {
+      "index": 95,
+      "file": "chunks/chunk_0095.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1088883,
+      "b64Bytes": 1451844
+    },
+    {
+      "index": 96,
+      "file": "chunks/chunk_0096.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 985970,
+      "b64Bytes": 1314628
+    },
+    {
+      "index": 97,
+      "file": "chunks/chunk_0097.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1032950,
+      "b64Bytes": 1377268
+    },
+    {
+      "index": 98,
+      "file": "chunks/chunk_0098.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1036709,
+      "b64Bytes": 1382280
+    },
+    {
+      "index": 99,
+      "file": "chunks/chunk_0099.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 984531,
+      "b64Bytes": 1312708
+    },
+    {
+      "index": 100,
+      "file": "chunks/chunk_0100.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 820165,
+      "b64Bytes": 1093556
+    },
+    {
+      "index": 101,
+      "file": "chunks/chunk_0101.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 422344,
+      "b64Bytes": 563128
+    },
+    {
+      "index": 102,
+      "file": "chunks/chunk_0102.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 326773,
+      "b64Bytes": 435700
+    },
+    {
+      "index": 103,
+      "file": "chunks/chunk_0103.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 559974,
+      "b64Bytes": 746632
+    },
+    {
+      "index": 104,
+      "file": "chunks/chunk_0104.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 840197,
+      "b64Bytes": 1120264
+    },
+    {
+      "index": 105,
+      "file": "chunks/chunk_0105.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 976287,
+      "b64Bytes": 1301716
+    },
+    {
+      "index": 106,
+      "file": "chunks/chunk_0106.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 961332,
+      "b64Bytes": 1281776
+    },
+    {
+      "index": 107,
+      "file": "chunks/chunk_0107.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 884247,
+      "b64Bytes": 1178996
+    },
+    {
+      "index": 108,
+      "file": "chunks/chunk_0108.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 934683,
+      "b64Bytes": 1246244
+    },
+    {
+      "index": 109,
+      "file": "chunks/chunk_0109.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 864309,
+      "b64Bytes": 1152412
+    },
+    {
+      "index": 110,
+      "file": "chunks/chunk_0110.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 785107,
+      "b64Bytes": 1046812
+    },
+    {
+      "index": 111,
+      "file": "chunks/chunk_0111.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 259961,
+      "b64Bytes": 346616
+    },
+    {
+      "index": 112,
+      "file": "chunks/chunk_0112.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 264977,
+      "b64Bytes": 353304
+    },
+    {
+      "index": 113,
+      "file": "chunks/chunk_0113.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 937890,
+      "b64Bytes": 1250520
+    },
+    {
+      "index": 114,
+      "file": "chunks/chunk_0114.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 528320,
+      "b64Bytes": 704428
+    },
+    {
+      "index": 115,
+      "file": "chunks/chunk_0115.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 850997,
+      "b64Bytes": 1134664
+    },
+    {
+      "index": 116,
+      "file": "chunks/chunk_0116.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 742772,
+      "b64Bytes": 990364
+    },
+    {
+      "index": 117,
+      "file": "chunks/chunk_0117.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 551885,
+      "b64Bytes": 735848
+    },
+    {
+      "index": 118,
+      "file": "chunks/chunk_0118.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 880236,
+      "b64Bytes": 1173648
+    },
+    {
+      "index": 119,
+      "file": "chunks/chunk_0119.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 577582,
+      "b64Bytes": 770112
+    },
+    {
+      "index": 120,
+      "file": "chunks/chunk_0120.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 421088,
+      "b64Bytes": 561452
+    },
+    {
+      "index": 121,
+      "file": "chunks/chunk_0121.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 148860,
+      "b64Bytes": 198480
+    },
+    {
+      "index": 122,
+      "file": "chunks/chunk_0122.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 192701,
+      "b64Bytes": 256936
+    },
+    {
+      "index": 123,
+      "file": "chunks/chunk_0123.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 216441,
+      "b64Bytes": 288588
+    },
+    {
+      "index": 124,
+      "file": "chunks/chunk_0124.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 191088,
+      "b64Bytes": 254784
+    },
+    {
+      "index": 125,
+      "file": "chunks/chunk_0125.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 177779,
+      "b64Bytes": 237040
+    },
+    {
+      "index": 126,
+      "file": "chunks/chunk_0126.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 176118,
+      "b64Bytes": 234824
+    },
+    {
+      "index": 127,
+      "file": "chunks/chunk_0127.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 470004,
+      "b64Bytes": 626672
+    },
+    {
+      "index": 128,
+      "file": "chunks/chunk_0128.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 448702,
+      "b64Bytes": 598272
+    },
+    {
+      "index": 129,
+      "file": "chunks/chunk_0129.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 440608,
+      "b64Bytes": 587480
+    },
+    {
+      "index": 130,
+      "file": "chunks/chunk_0130.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 515955,
+      "b64Bytes": 687940
+    },
+    {
+      "index": 131,
+      "file": "chunks/chunk_0131.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 593236,
+      "b64Bytes": 790984
+    },
+    {
+      "index": 132,
+      "file": "chunks/chunk_0132.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 971884,
+      "b64Bytes": 1295848
+    },
+    {
+      "index": 133,
+      "file": "chunks/chunk_0133.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1089273,
+      "b64Bytes": 1452364
+    },
+    {
+      "index": 134,
+      "file": "chunks/chunk_0134.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1392116,
+      "b64Bytes": 1856156
+    },
+    {
+      "index": 135,
+      "file": "chunks/chunk_0135.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 791896,
+      "b64Bytes": 1055864
+    },
+    {
+      "index": 136,
+      "file": "chunks/chunk_0136.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 165911,
+      "b64Bytes": 221216
+    },
+    {
+      "index": 137,
+      "file": "chunks/chunk_0137.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 229138,
+      "b64Bytes": 305520
+    },
+    {
+      "index": 138,
+      "file": "chunks/chunk_0138.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 276673,
+      "b64Bytes": 368900
+    },
+    {
+      "index": 139,
+      "file": "chunks/chunk_0139.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 263821,
+      "b64Bytes": 351764
+    },
+    {
+      "index": 140,
+      "file": "chunks/chunk_0140.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 291667,
+      "b64Bytes": 388892
+    },
+    {
+      "index": 141,
+      "file": "chunks/chunk_0141.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 173363,
+      "b64Bytes": 231152
+    },
+    {
+      "index": 142,
+      "file": "chunks/chunk_0142.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 202599,
+      "b64Bytes": 270132
+    },
+    {
+      "index": 143,
+      "file": "chunks/chunk_0143.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 390144,
+      "b64Bytes": 520192
+    },
+    {
+      "index": 144,
+      "file": "chunks/chunk_0144.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1192561,
+      "b64Bytes": 1590084
+    },
+    {
+      "index": 145,
+      "file": "chunks/chunk_0145.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1176996,
+      "b64Bytes": 1569328
+    },
+    {
+      "index": 146,
+      "file": "chunks/chunk_0146.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1154368,
+      "b64Bytes": 1539160
+    },
+    {
+      "index": 147,
+      "file": "chunks/chunk_0147.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1087091,
+      "b64Bytes": 1449456
+    },
+    {
+      "index": 148,
+      "file": "chunks/chunk_0148.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 939756,
+      "b64Bytes": 1253008
+    },
+    {
+      "index": 149,
+      "file": "chunks/chunk_0149.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 923293,
+      "b64Bytes": 1231060
+    },
+    {
+      "index": 150,
+      "file": "chunks/chunk_0150.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 763949,
+      "b64Bytes": 1018600
+    },
+    {
+      "index": 151,
+      "file": "chunks/chunk_0151.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 680689,
+      "b64Bytes": 907588
+    },
+    {
+      "index": 152,
+      "file": "chunks/chunk_0152.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 560820,
+      "b64Bytes": 747760
+    },
+    {
+      "index": 153,
+      "file": "chunks/chunk_0153.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 409747,
+      "b64Bytes": 546332
+    },
+    {
+      "index": 154,
+      "file": "chunks/chunk_0154.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 254793,
+      "b64Bytes": 339724
+    },
+    {
+      "index": 155,
+      "file": "chunks/chunk_0155.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 193934,
+      "b64Bytes": 258580
+    },
+    {
+      "index": 156,
+      "file": "chunks/chunk_0156.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 288702,
+      "b64Bytes": 384936
+    },
+    {
+      "index": 157,
+      "file": "chunks/chunk_0157.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 213662,
+      "b64Bytes": 284884
+    },
+    {
+      "index": 158,
+      "file": "chunks/chunk_0158.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 242870,
+      "b64Bytes": 323828
+    },
+    {
+      "index": 159,
+      "file": "chunks/chunk_0159.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 272562,
+      "b64Bytes": 363416
+    },
+    {
+      "index": 160,
+      "file": "chunks/chunk_0160.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 237493,
+      "b64Bytes": 316660
+    },
+    {
+      "index": 161,
+      "file": "chunks/chunk_0161.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 367972,
+      "b64Bytes": 490632
+    },
+    {
+      "index": 162,
+      "file": "chunks/chunk_0162.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 936049,
+      "b64Bytes": 1248068
+    },
+    {
+      "index": 163,
+      "file": "chunks/chunk_0163.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1146022,
+      "b64Bytes": 1528032
+    },
+    {
+      "index": 164,
+      "file": "chunks/chunk_0164.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1307473,
+      "b64Bytes": 1743300
+    },
+    {
+      "index": 165,
+      "file": "chunks/chunk_0165.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 894330,
+      "b64Bytes": 1192440
+    },
+    {
+      "index": 166,
+      "file": "chunks/chunk_0166.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 674560,
+      "b64Bytes": 899416
+    },
+    {
+      "index": 167,
+      "file": "chunks/chunk_0167.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 1484312,
+      "b64Bytes": 1979084
+    },
+    {
+      "index": 168,
+      "file": "chunks/chunk_0168.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 124315,
+      "b64Bytes": 165756
+    },
+    {
+      "index": 169,
+      "file": "chunks/chunk_0169.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 305555,
+      "b64Bytes": 407408
+    },
+    {
+      "index": 170,
+      "file": "chunks/chunk_0170.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 414377,
+      "b64Bytes": 552504
+    },
+    {
+      "index": 171,
+      "file": "chunks/chunk_0171.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 289390,
+      "b64Bytes": 385856
+    },
+    {
+      "index": 172,
+      "file": "chunks/chunk_0172.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 370017,
+      "b64Bytes": 493356
+    },
+    {
+      "index": 173,
+      "file": "chunks/chunk_0173.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 382317,
+      "b64Bytes": 509756
+    },
+    {
+      "index": 174,
+      "file": "chunks/chunk_0174.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 306734,
+      "b64Bytes": 408980
+    },
+    {
+      "index": 175,
+      "file": "chunks/chunk_0175.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 365876,
+      "b64Bytes": 487836
+    },
+    {
+      "index": 176,
+      "file": "chunks/chunk_0176.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 524188,
+      "b64Bytes": 698920
+    },
+    {
+      "index": 177,
+      "file": "chunks/chunk_0177.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 245639,
+      "b64Bytes": 327520
+    },
+    {
+      "index": 178,
+      "file": "chunks/chunk_0178.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 240574,
+      "b64Bytes": 320768
+    },
+    {
+      "index": 179,
+      "file": "chunks/chunk_0179.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 244027,
+      "b64Bytes": 325372
+    },
+    {
+      "index": 180,
+      "file": "chunks/chunk_0180.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 255027,
+      "b64Bytes": 340036
+    },
+    {
+      "index": 181,
+      "file": "chunks/chunk_0181.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 466312,
+      "b64Bytes": 621752
+    },
+    {
+      "index": 182,
+      "file": "chunks/chunk_0182.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 425348,
+      "b64Bytes": 567132
+    },
+    {
+      "index": 183,
+      "file": "chunks/chunk_0183.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 297077,
+      "b64Bytes": 396104
+    },
+    {
+      "index": 184,
+      "file": "chunks/chunk_0184.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 314857,
+      "b64Bytes": 419812
+    },
+    {
+      "index": 185,
+      "file": "chunks/chunk_0185.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 302463,
+      "b64Bytes": 403284
+    },
+    {
+      "index": 186,
+      "file": "chunks/chunk_0186.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 282675,
+      "b64Bytes": 376900
+    },
+    {
+      "index": 187,
+      "file": "chunks/chunk_0187.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 281721,
+      "b64Bytes": 375628
+    },
+    {
+      "index": 188,
+      "file": "chunks/chunk_0188.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 290082,
+      "b64Bytes": 386776
+    },
+    {
+      "index": 189,
+      "file": "chunks/chunk_0189.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 289398,
+      "b64Bytes": 385864
+    },
+    {
+      "index": 190,
+      "file": "chunks/chunk_0190.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 296589,
+      "b64Bytes": 395452
+    },
+    {
+      "index": 191,
+      "file": "chunks/chunk_0191.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 297011,
+      "b64Bytes": 396016
+    },
+    {
+      "index": 192,
+      "file": "chunks/chunk_0192.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 301913,
+      "b64Bytes": 402552
+    },
+    {
+      "index": 193,
+      "file": "chunks/chunk_0193.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 271809,
+      "b64Bytes": 362412
+    },
+    {
+      "index": 194,
+      "file": "chunks/chunk_0194.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 269632,
+      "b64Bytes": 359512
+    },
+    {
+      "index": 195,
+      "file": "chunks/chunk_0195.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 272842,
+      "b64Bytes": 363792
+    },
+    {
+      "index": 196,
+      "file": "chunks/chunk_0196.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 292411,
+      "b64Bytes": 389884
+    },
+    {
+      "index": 197,
+      "file": "chunks/chunk_0197.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 286640,
+      "b64Bytes": 382188
+    },
+    {
+      "index": 198,
+      "file": "chunks/chunk_0198.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 294843,
+      "b64Bytes": 393124
+    },
+    {
+      "index": 199,
+      "file": "chunks/chunk_0199.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 308122,
+      "b64Bytes": 410832
+    },
+    {
+      "index": 200,
+      "file": "chunks/chunk_0200.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 293074,
+      "b64Bytes": 390768
+    },
+    {
+      "index": 201,
+      "file": "chunks/chunk_0201.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 286162,
+      "b64Bytes": 381552
+    },
+    {
+      "index": 202,
+      "file": "chunks/chunk_0202.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 285687,
+      "b64Bytes": 380916
+    },
+    {
+      "index": 203,
+      "file": "chunks/chunk_0203.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 292040,
+      "b64Bytes": 389388
+    },
+    {
+      "index": 204,
+      "file": "chunks/chunk_0204.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 302390,
+      "b64Bytes": 403188
+    },
+    {
+      "index": 205,
+      "file": "chunks/chunk_0205.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 293142,
+      "b64Bytes": 390856
+    },
+    {
+      "index": 206,
+      "file": "chunks/chunk_0206.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 295825,
+      "b64Bytes": 394436
+    },
+    {
+      "index": 207,
+      "file": "chunks/chunk_0207.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 268069,
+      "b64Bytes": 357428
+    },
+    {
+      "index": 208,
+      "file": "chunks/chunk_0208.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 277359,
+      "b64Bytes": 369812
+    },
+    {
+      "index": 209,
+      "file": "chunks/chunk_0209.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 266733,
+      "b64Bytes": 355644
+    },
+    {
+      "index": 210,
+      "file": "chunks/chunk_0210.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 267856,
+      "b64Bytes": 357144
+    },
+    {
+      "index": 211,
+      "file": "chunks/chunk_0211.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 290896,
+      "b64Bytes": 387864
+    },
+    {
+      "index": 212,
+      "file": "chunks/chunk_0212.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 276560,
+      "b64Bytes": 368748
+    },
+    {
+      "index": 213,
+      "file": "chunks/chunk_0213.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 274506,
+      "b64Bytes": 366008
+    },
+    {
+      "index": 214,
+      "file": "chunks/chunk_0214.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 288340,
+      "b64Bytes": 384456
+    },
+    {
+      "index": 215,
+      "file": "chunks/chunk_0215.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366917,
+      "b64Bytes": 489224
+    },
+    {
+      "index": 216,
+      "file": "chunks/chunk_0216.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 368662,
+      "b64Bytes": 491552
+    },
+    {
+      "index": 217,
+      "file": "chunks/chunk_0217.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 397864,
+      "b64Bytes": 530488
+    },
+    {
+      "index": 218,
+      "file": "chunks/chunk_0218.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 368467,
+      "b64Bytes": 491292
+    },
+    {
+      "index": 219,
+      "file": "chunks/chunk_0219.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366395,
+      "b64Bytes": 488528
+    },
+    {
+      "index": 220,
+      "file": "chunks/chunk_0220.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 369668,
+      "b64Bytes": 492892
+    },
+    {
+      "index": 221,
+      "file": "chunks/chunk_0221.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 387997,
+      "b64Bytes": 517332
+    },
+    {
+      "index": 222,
+      "file": "chunks/chunk_0222.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 360264,
+      "b64Bytes": 480352
+    },
+    {
+      "index": 223,
+      "file": "chunks/chunk_0223.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 361886,
+      "b64Bytes": 482516
+    },
+    {
+      "index": 224,
+      "file": "chunks/chunk_0224.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 363150,
+      "b64Bytes": 484200
+    },
+    {
+      "index": 225,
+      "file": "chunks/chunk_0225.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 397036,
+      "b64Bytes": 529384
+    },
+    {
+      "index": 226,
+      "file": "chunks/chunk_0226.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 365760,
+      "b64Bytes": 487680
+    },
+    {
+      "index": 227,
+      "file": "chunks/chunk_0227.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366170,
+      "b64Bytes": 488228
+    },
+    {
+      "index": 228,
+      "file": "chunks/chunk_0228.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 365798,
+      "b64Bytes": 487732
+    },
+    {
+      "index": 229,
+      "file": "chunks/chunk_0229.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 392034,
+      "b64Bytes": 522712
+    },
+    {
+      "index": 230,
+      "file": "chunks/chunk_0230.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 369687,
+      "b64Bytes": 492916
+    },
+    {
+      "index": 231,
+      "file": "chunks/chunk_0231.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 365049,
+      "b64Bytes": 486732
+    },
+    {
+      "index": 232,
+      "file": "chunks/chunk_0232.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 369111,
+      "b64Bytes": 492148
+    },
+    {
+      "index": 233,
+      "file": "chunks/chunk_0233.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 380760,
+      "b64Bytes": 507680
+    },
+    {
+      "index": 234,
+      "file": "chunks/chunk_0234.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 368093,
+      "b64Bytes": 490792
+    },
+    {
+      "index": 235,
+      "file": "chunks/chunk_0235.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366543,
+      "b64Bytes": 488724
+    },
+    {
+      "index": 236,
+      "file": "chunks/chunk_0236.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 359129,
+      "b64Bytes": 478840
+    },
+    {
+      "index": 237,
+      "file": "chunks/chunk_0237.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 376664,
+      "b64Bytes": 502220
+    },
+    {
+      "index": 238,
+      "file": "chunks/chunk_0238.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 361714,
+      "b64Bytes": 482288
+    },
+    {
+      "index": 239,
+      "file": "chunks/chunk_0239.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 370627,
+      "b64Bytes": 494172
+    },
+    {
+      "index": 240,
+      "file": "chunks/chunk_0240.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 368929,
+      "b64Bytes": 491908
+    },
+    {
+      "index": 241,
+      "file": "chunks/chunk_0241.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 388905,
+      "b64Bytes": 518540
+    },
+    {
+      "index": 242,
+      "file": "chunks/chunk_0242.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 364142,
+      "b64Bytes": 485524
+    },
+    {
+      "index": 243,
+      "file": "chunks/chunk_0243.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 371408,
+      "b64Bytes": 495212
+    },
+    {
+      "index": 244,
+      "file": "chunks/chunk_0244.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 369493,
+      "b64Bytes": 492660
+    },
+    {
+      "index": 245,
+      "file": "chunks/chunk_0245.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 386376,
+      "b64Bytes": 515168
+    },
+    {
+      "index": 246,
+      "file": "chunks/chunk_0246.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 373041,
+      "b64Bytes": 497388
+    },
+    {
+      "index": 247,
+      "file": "chunks/chunk_0247.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 361559,
+      "b64Bytes": 482080
+    },
+    {
+      "index": 248,
+      "file": "chunks/chunk_0248.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 368377,
+      "b64Bytes": 491172
+    },
+    {
+      "index": 249,
+      "file": "chunks/chunk_0249.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 380835,
+      "b64Bytes": 507780
+    },
+    {
+      "index": 250,
+      "file": "chunks/chunk_0250.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 270946,
+      "b64Bytes": 361264
+    },
+    {
+      "index": 251,
+      "file": "chunks/chunk_0251.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 268299,
+      "b64Bytes": 357732
+    },
+    {
+      "index": 252,
+      "file": "chunks/chunk_0252.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 274856,
+      "b64Bytes": 366476
+    },
+    {
+      "index": 253,
+      "file": "chunks/chunk_0253.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 287185,
+      "b64Bytes": 382916
+    },
+    {
+      "index": 254,
+      "file": "chunks/chunk_0254.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 274702,
+      "b64Bytes": 366272
+    },
+    {
+      "index": 255,
+      "file": "chunks/chunk_0255.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 270911,
+      "b64Bytes": 361216
+    },
+    {
+      "index": 256,
+      "file": "chunks/chunk_0256.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 267720,
+      "b64Bytes": 356960
+    },
+    {
+      "index": 257,
+      "file": "chunks/chunk_0257.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 268420,
+      "b64Bytes": 357896
+    },
+    {
+      "index": 258,
+      "file": "chunks/chunk_0258.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 300479,
+      "b64Bytes": 400640
+    },
+    {
+      "index": 259,
+      "file": "chunks/chunk_0259.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 291749,
+      "b64Bytes": 389000
+    },
+    {
+      "index": 260,
+      "file": "chunks/chunk_0260.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 297939,
+      "b64Bytes": 397252
+    },
+    {
+      "index": 261,
+      "file": "chunks/chunk_0261.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 275651,
+      "b64Bytes": 367536
+    },
+    {
+      "index": 262,
+      "file": "chunks/chunk_0262.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 269075,
+      "b64Bytes": 358768
+    },
+    {
+      "index": 263,
+      "file": "chunks/chunk_0263.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 260275,
+      "b64Bytes": 347036
+    },
+    {
+      "index": 264,
+      "file": "chunks/chunk_0264.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 277532,
+      "b64Bytes": 370044
+    },
+    {
+      "index": 265,
+      "file": "chunks/chunk_0265.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 281564,
+      "b64Bytes": 375420
+    },
+    {
+      "index": 266,
+      "file": "chunks/chunk_0266.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 288320,
+      "b64Bytes": 384428
+    },
+    {
+      "index": 267,
+      "file": "chunks/chunk_0267.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 279095,
+      "b64Bytes": 372128
+    },
+    {
+      "index": 268,
+      "file": "chunks/chunk_0268.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 282498,
+      "b64Bytes": 376664
+    },
+    {
+      "index": 269,
+      "file": "chunks/chunk_0269.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 269808,
+      "b64Bytes": 359744
+    },
+    {
+      "index": 270,
+      "file": "chunks/chunk_0270.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 280714,
+      "b64Bytes": 374288
+    },
+    {
+      "index": 271,
+      "file": "chunks/chunk_0271.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 265270,
+      "b64Bytes": 353696
+    },
+    {
+      "index": 272,
+      "file": "chunks/chunk_0272.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 380159,
+      "b64Bytes": 506880
+    },
+    {
+      "index": 273,
+      "file": "chunks/chunk_0273.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 365261,
+      "b64Bytes": 487016
+    },
+    {
+      "index": 274,
+      "file": "chunks/chunk_0274.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 364542,
+      "b64Bytes": 486056
+    },
+    {
+      "index": 275,
+      "file": "chunks/chunk_0275.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 372457,
+      "b64Bytes": 496612
+    },
+    {
+      "index": 276,
+      "file": "chunks/chunk_0276.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 380645,
+      "b64Bytes": 507528
+    },
+    {
+      "index": 277,
+      "file": "chunks/chunk_0277.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 369676,
+      "b64Bytes": 492904
+    },
+    {
+      "index": 278,
+      "file": "chunks/chunk_0278.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 376956,
+      "b64Bytes": 502608
+    },
+    {
+      "index": 279,
+      "file": "chunks/chunk_0279.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 397088,
+      "b64Bytes": 529452
+    },
+    {
+      "index": 280,
+      "file": "chunks/chunk_0280.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 363495,
+      "b64Bytes": 484660
+    },
+    {
+      "index": 281,
+      "file": "chunks/chunk_0281.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 352368,
+      "b64Bytes": 469824
+    },
+    {
+      "index": 282,
+      "file": "chunks/chunk_0282.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 355971,
+      "b64Bytes": 474628
+    },
+    {
+      "index": 283,
+      "file": "chunks/chunk_0283.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 361878,
+      "b64Bytes": 482504
+    },
+    {
+      "index": 284,
+      "file": "chunks/chunk_0284.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 359634,
+      "b64Bytes": 479512
+    },
+    {
+      "index": 285,
+      "file": "chunks/chunk_0285.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 342704,
+      "b64Bytes": 456940
+    },
+    {
+      "index": 286,
+      "file": "chunks/chunk_0286.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 373270,
+      "b64Bytes": 497696
+    },
+    {
+      "index": 287,
+      "file": "chunks/chunk_0287.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 364279,
+      "b64Bytes": 485708
+    },
+    {
+      "index": 288,
+      "file": "chunks/chunk_0288.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 356677,
+      "b64Bytes": 475572
+    },
+    {
+      "index": 289,
+      "file": "chunks/chunk_0289.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 378262,
+      "b64Bytes": 504352
+    },
+    {
+      "index": 290,
+      "file": "chunks/chunk_0290.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 351182,
+      "b64Bytes": 468244
+    },
+    {
+      "index": 291,
+      "file": "chunks/chunk_0291.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 362776,
+      "b64Bytes": 483704
+    },
+    {
+      "index": 292,
+      "file": "chunks/chunk_0292.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 359293,
+      "b64Bytes": 479060
+    },
+    {
+      "index": 293,
+      "file": "chunks/chunk_0293.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 364143,
+      "b64Bytes": 485524
+    },
+    {
+      "index": 294,
+      "file": "chunks/chunk_0294.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 399393,
+      "b64Bytes": 532524
+    },
+    {
+      "index": 295,
+      "file": "chunks/chunk_0295.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 274885,
+      "b64Bytes": 366516
+    },
+    {
+      "index": 296,
+      "file": "chunks/chunk_0296.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 370464,
+      "b64Bytes": 493952
+    },
+    {
+      "index": 297,
+      "file": "chunks/chunk_0297.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 404729,
+      "b64Bytes": 539640
+    },
+    {
+      "index": 298,
+      "file": "chunks/chunk_0298.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 405661,
+      "b64Bytes": 540884
+    },
+    {
+      "index": 299,
+      "file": "chunks/chunk_0299.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 422025,
+      "b64Bytes": 562700
+    },
+    {
+      "index": 300,
+      "file": "chunks/chunk_0300.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 408214,
+      "b64Bytes": 544288
+    },
+    {
+      "index": 301,
+      "file": "chunks/chunk_0301.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 432245,
+      "b64Bytes": 576328
+    },
+    {
+      "index": 302,
+      "file": "chunks/chunk_0302.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 292902,
+      "b64Bytes": 390536
+    },
+    {
+      "index": 303,
+      "file": "chunks/chunk_0303.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 378358,
+      "b64Bytes": 504480
+    },
+    {
+      "index": 304,
+      "file": "chunks/chunk_0304.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 363907,
+      "b64Bytes": 485212
+    },
+    {
+      "index": 305,
+      "file": "chunks/chunk_0305.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366187,
+      "b64Bytes": 488252
+    },
+    {
+      "index": 306,
+      "file": "chunks/chunk_0306.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 364167,
+      "b64Bytes": 485556
+    },
+    {
+      "index": 307,
+      "file": "chunks/chunk_0307.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 362363,
+      "b64Bytes": 483152
+    },
+    {
+      "index": 308,
+      "file": "chunks/chunk_0308.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 377216,
+      "b64Bytes": 502956
+    },
+    {
+      "index": 309,
+      "file": "chunks/chunk_0309.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 383465,
+      "b64Bytes": 511288
+    },
+    {
+      "index": 310,
+      "file": "chunks/chunk_0310.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 376040,
+      "b64Bytes": 501388
+    },
+    {
+      "index": 311,
+      "file": "chunks/chunk_0311.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 382038,
+      "b64Bytes": 509384
+    },
+    {
+      "index": 312,
+      "file": "chunks/chunk_0312.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 415015,
+      "b64Bytes": 553356
+    },
+    {
+      "index": 313,
+      "file": "chunks/chunk_0313.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366965,
+      "b64Bytes": 489288
+    },
+    {
+      "index": 314,
+      "file": "chunks/chunk_0314.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 361622,
+      "b64Bytes": 482164
+    },
+    {
+      "index": 315,
+      "file": "chunks/chunk_0315.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 373422,
+      "b64Bytes": 497896
+    },
+    {
+      "index": 316,
+      "file": "chunks/chunk_0316.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 366897,
+      "b64Bytes": 489196
+    },
+    {
+      "index": 317,
+      "file": "chunks/chunk_0317.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 408226,
+      "b64Bytes": 544304
+    },
+    {
+      "index": 318,
+      "file": "chunks/chunk_0318.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 396041,
+      "b64Bytes": 528056
+    },
+    {
+      "index": 319,
+      "file": "chunks/chunk_0319.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 436496,
+      "b64Bytes": 581996
+    },
+    {
+      "index": 320,
+      "file": "chunks/chunk_0320.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 362631,
+      "b64Bytes": 483508
+    },
+    {
+      "index": 321,
+      "file": "chunks/chunk_0321.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 370308,
+      "b64Bytes": 493744
+    },
+    {
+      "index": 322,
+      "file": "chunks/chunk_0322.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 348652,
+      "b64Bytes": 464872
+    },
+    {
+      "index": 323,
+      "file": "chunks/chunk_0323.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 487525,
+      "b64Bytes": 650036
+    },
+    {
+      "index": 324,
+      "file": "chunks/chunk_0324.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 386430,
+      "b64Bytes": 515240
+    },
+    {
+      "index": 325,
+      "file": "chunks/chunk_0325.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 392921,
+      "b64Bytes": 523896
+    },
+    {
+      "index": 326,
+      "file": "chunks/chunk_0326.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 352844,
+      "b64Bytes": 470460
+    },
+    {
+      "index": 327,
+      "file": "chunks/chunk_0327.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 357561,
+      "b64Bytes": 476748
+    },
+    {
+      "index": 328,
+      "file": "chunks/chunk_0328.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 401281,
+      "b64Bytes": 535044
+    },
+    {
+      "index": 329,
+      "file": "chunks/chunk_0329.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 511267,
+      "b64Bytes": 681692
+    },
+    {
+      "index": 330,
+      "file": "chunks/chunk_0330.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 400806,
+      "b64Bytes": 534408
+    },
+    {
+      "index": 331,
+      "file": "chunks/chunk_0331.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 394866,
+      "b64Bytes": 526488
+    },
+    {
+      "index": 332,
+      "file": "chunks/chunk_0332.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 414773,
+      "b64Bytes": 553032
+    },
+    {
+      "index": 333,
+      "file": "chunks/chunk_0333.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 403653,
+      "b64Bytes": 538204
+    },
+    {
+      "index": 334,
+      "file": "chunks/chunk_0334.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 381103,
+      "b64Bytes": 508140
+    },
+    {
+      "index": 335,
+      "file": "chunks/chunk_0335.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 389087,
+      "b64Bytes": 518784
+    },
+    {
+      "index": 336,
+      "file": "chunks/chunk_0336.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 375186,
+      "b64Bytes": 500248
+    },
+    {
+      "index": 337,
+      "file": "chunks/chunk_0337.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 395436,
+      "b64Bytes": 527248
+    },
+    {
+      "index": 338,
+      "file": "chunks/chunk_0338.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 396312,
+      "b64Bytes": 528416
+    },
+    {
+      "index": 339,
+      "file": "chunks/chunk_0339.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 384079,
+      "b64Bytes": 512108
+    },
+    {
+      "index": 340,
+      "file": "chunks/chunk_0340.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 472861,
+      "b64Bytes": 630484
+    },
+    {
+      "index": 341,
+      "file": "chunks/chunk_0341.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 480099,
+      "b64Bytes": 640132
+    },
+    {
+      "index": 342,
+      "file": "chunks/chunk_0342.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 453838,
+      "b64Bytes": 605120
+    },
+    {
+      "index": 343,
+      "file": "chunks/chunk_0343.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 531597,
+      "b64Bytes": 708796
+    },
+    {
+      "index": 344,
+      "file": "chunks/chunk_0344.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 437699,
+      "b64Bytes": 583600
+    },
+    {
+      "index": 345,
+      "file": "chunks/chunk_0345.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 506424,
+      "b64Bytes": 675232
+    },
+    {
+      "index": 346,
+      "file": "chunks/chunk_0346.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 453912,
+      "b64Bytes": 605216
+    },
+    {
+      "index": 347,
+      "file": "chunks/chunk_0347.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 508431,
+      "b64Bytes": 677908
+    },
+    {
+      "index": 348,
+      "file": "chunks/chunk_0348.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 492115,
+      "b64Bytes": 656156
+    },
+    {
+      "index": 349,
+      "file": "chunks/chunk_0349.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 391411,
+      "b64Bytes": 521884
+    },
+    {
+      "index": 350,
+      "file": "chunks/chunk_0350.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 486595,
+      "b64Bytes": 648796
+    },
+    {
+      "index": 351,
+      "file": "chunks/chunk_0351.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 494343,
+      "b64Bytes": 659124
+    },
+    {
+      "index": 352,
+      "file": "chunks/chunk_0352.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 519074,
+      "b64Bytes": 692100
+    },
+    {
+      "index": 353,
+      "file": "chunks/chunk_0353.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 537188,
+      "b64Bytes": 716252
+    },
+    {
+      "index": 354,
+      "file": "chunks/chunk_0354.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 474437,
+      "b64Bytes": 632584
+    },
+    {
+      "index": 355,
+      "file": "chunks/chunk_0355.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 597470,
+      "b64Bytes": 796628
+    },
+    {
+      "index": 356,
+      "file": "chunks/chunk_0356.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 486101,
+      "b64Bytes": 648136
+    },
+    {
+      "index": 357,
+      "file": "chunks/chunk_0357.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 457604,
+      "b64Bytes": 610140
+    },
+    {
+      "index": 358,
+      "file": "chunks/chunk_0358.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 559488,
+      "b64Bytes": 745984
+    },
+    {
+      "index": 359,
+      "file": "chunks/chunk_0359.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 466291,
+      "b64Bytes": 621724
+    },
+    {
+      "index": 360,
+      "file": "chunks/chunk_0360.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 558409,
+      "b64Bytes": 744548
+    },
+    {
+      "index": 361,
+      "file": "chunks/chunk_0361.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 613084,
+      "b64Bytes": 817448
+    },
+    {
+      "index": 362,
+      "file": "chunks/chunk_0362.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 641752,
+      "b64Bytes": 855672
+    },
+    {
+      "index": 363,
+      "file": "chunks/chunk_0363.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 645691,
+      "b64Bytes": 860924
+    },
+    {
+      "index": 364,
+      "file": "chunks/chunk_0364.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 553144,
+      "b64Bytes": 737528
+    },
+    {
+      "index": 365,
+      "file": "chunks/chunk_0365.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 636574,
+      "b64Bytes": 848768
+    },
+    {
+      "index": 366,
+      "file": "chunks/chunk_0366.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 553090,
+      "b64Bytes": 737456
+    },
+    {
+      "index": 367,
+      "file": "chunks/chunk_0367.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 445977,
+      "b64Bytes": 594636
+    },
+    {
+      "index": 368,
+      "file": "chunks/chunk_0368.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 462010,
+      "b64Bytes": 616016
+    },
+    {
+      "index": 369,
+      "file": "chunks/chunk_0369.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 612833,
+      "b64Bytes": 817112
+    },
+    {
+      "index": 370,
+      "file": "chunks/chunk_0370.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 580927,
+      "b64Bytes": 774572
+    },
+    {
+      "index": 371,
+      "file": "chunks/chunk_0371.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 576489,
+      "b64Bytes": 768652
+    },
+    {
+      "index": 372,
+      "file": "chunks/chunk_0372.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 158918,
+      "b64Bytes": 211892
+    },
+    {
+      "index": 373,
+      "file": "chunks/chunk_0373.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 584026,
+      "b64Bytes": 778704
+    },
+    {
+      "index": 374,
+      "file": "chunks/chunk_0374.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 566762,
+      "b64Bytes": 755684
+    },
+    {
+      "index": 375,
+      "file": "chunks/chunk_0375.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 316788,
+      "b64Bytes": 422384
+    },
+    {
+      "index": 376,
+      "file": "chunks/chunk_0376.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 562281,
+      "b64Bytes": 749708
+    },
+    {
+      "index": 377,
+      "file": "chunks/chunk_0377.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 608892,
+      "b64Bytes": 811856
+    },
+    {
+      "index": 378,
+      "file": "chunks/chunk_0378.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 330046,
+      "b64Bytes": 440064
+    },
+    {
+      "index": 379,
+      "file": "chunks/chunk_0379.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 634903,
+      "b64Bytes": 846540
+    },
+    {
+      "index": 380,
+      "file": "chunks/chunk_0380.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 307980,
+      "b64Bytes": 410640
+    },
+    {
+      "index": 381,
+      "file": "chunks/chunk_0381.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 575006,
+      "b64Bytes": 766676
+    },
+    {
+      "index": 382,
+      "file": "chunks/chunk_0382.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 411951,
+      "b64Bytes": 549268
+    },
+    {
+      "index": 383,
+      "file": "chunks/chunk_0383.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 628267,
+      "b64Bytes": 837692
+    },
+    {
+      "index": 384,
+      "file": "chunks/chunk_0384.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 428239,
+      "b64Bytes": 570988
+    },
+    {
+      "index": 385,
+      "file": "chunks/chunk_0385.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 531436,
+      "b64Bytes": 708584
+    },
+    {
+      "index": 386,
+      "file": "chunks/chunk_0386.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 410574,
+      "b64Bytes": 547432
+    },
+    {
+      "index": 387,
+      "file": "chunks/chunk_0387.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 620052,
+      "b64Bytes": 826736
+    },
+    {
+      "index": 388,
+      "file": "chunks/chunk_0388.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 463600,
+      "b64Bytes": 618136
+    },
+    {
+      "index": 389,
+      "file": "chunks/chunk_0389.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 589639,
+      "b64Bytes": 786188
+    },
+    {
+      "index": 390,
+      "file": "chunks/chunk_0390.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 410213,
+      "b64Bytes": 546952
+    },
+    {
+      "index": 391,
+      "file": "chunks/chunk_0391.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 428607,
+      "b64Bytes": 571476
+    },
+    {
+      "index": 392,
+      "file": "chunks/chunk_0392.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 651854,
+      "b64Bytes": 869140
+    },
+    {
+      "index": 393,
+      "file": "chunks/chunk_0393.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 437048,
+      "b64Bytes": 582732
+    },
+    {
+      "index": 394,
+      "file": "chunks/chunk_0394.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 428988,
+      "b64Bytes": 571984
+    },
+    {
+      "index": 395,
+      "file": "chunks/chunk_0395.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 631256,
+      "b64Bytes": 841676
+    },
+    {
+      "index": 396,
+      "file": "chunks/chunk_0396.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 412801,
+      "b64Bytes": 550404
+    },
+    {
+      "index": 397,
+      "file": "chunks/chunk_0397.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 398380,
+      "b64Bytes": 531176
+    },
+    {
+      "index": 398,
+      "file": "chunks/chunk_0398.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 695458,
+      "b64Bytes": 927280
+    },
+    {
+      "index": 399,
+      "file": "chunks/chunk_0399.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 423749,
+      "b64Bytes": 565000
+    },
+    {
+      "index": 400,
+      "file": "chunks/chunk_0400.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 422829,
+      "b64Bytes": 563772
+    },
+    {
+      "index": 401,
+      "file": "chunks/chunk_0401.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 623828,
+      "b64Bytes": 831772
+    },
+    {
+      "index": 402,
+      "file": "chunks/chunk_0402.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 612714,
+      "b64Bytes": 816952
+    },
+    {
+      "index": 403,
+      "file": "chunks/chunk_0403.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 423628,
+      "b64Bytes": 564840
+    },
+    {
+      "index": 404,
+      "file": "chunks/chunk_0404.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 418755,
+      "b64Bytes": 558340
+    },
+    {
+      "index": 405,
+      "file": "chunks/chunk_0405.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 606714,
+      "b64Bytes": 808952
+    },
+    {
+      "index": 406,
+      "file": "chunks/chunk_0406.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 632599,
+      "b64Bytes": 843468
+    },
+    {
+      "index": 407,
+      "file": "chunks/chunk_0407.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 308018,
+      "b64Bytes": 410692
+    },
+    {
+      "index": 408,
+      "file": "chunks/chunk_0408.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 409,
+      "file": "chunks/chunk_0409.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 410,
+      "file": "chunks/chunk_0410.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 411,
+      "file": "chunks/chunk_0411.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 412,
+      "file": "chunks/chunk_0412.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 413,
+      "file": "chunks/chunk_0413.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 414,
+      "file": "chunks/chunk_0414.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 415,
+      "file": "chunks/chunk_0415.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 416,
+      "file": "chunks/chunk_0416.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 417,
+      "file": "chunks/chunk_0417.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 418,
+      "file": "chunks/chunk_0418.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 419,
+      "file": "chunks/chunk_0419.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 420,
+      "file": "chunks/chunk_0420.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 421,
+      "file": "chunks/chunk_0421.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 422,
+      "file": "chunks/chunk_0422.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 423,
+      "file": "chunks/chunk_0423.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 424,
+      "file": "chunks/chunk_0424.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 425,
+      "file": "chunks/chunk_0425.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 426,
+      "file": "chunks/chunk_0426.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 427,
+      "file": "chunks/chunk_0427.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 428,
+      "file": "chunks/chunk_0428.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 429,
+      "file": "chunks/chunk_0429.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 430,
+      "file": "chunks/chunk_0430.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 431,
+      "file": "chunks/chunk_0431.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 432,
+      "file": "chunks/chunk_0432.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 433,
+      "file": "chunks/chunk_0433.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 434,
+      "file": "chunks/chunk_0434.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 435,
+      "file": "chunks/chunk_0435.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 436,
+      "file": "chunks/chunk_0436.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 437,
+      "file": "chunks/chunk_0437.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 438,
+      "file": "chunks/chunk_0438.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 439,
+      "file": "chunks/chunk_0439.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 440,
+      "file": "chunks/chunk_0440.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 441,
+      "file": "chunks/chunk_0441.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 442,
+      "file": "chunks/chunk_0442.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 443,
+      "file": "chunks/chunk_0443.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 444,
+      "file": "chunks/chunk_0444.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 445,
+      "file": "chunks/chunk_0445.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 446,
+      "file": "chunks/chunk_0446.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 447,
+      "file": "chunks/chunk_0447.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 448,
+      "file": "chunks/chunk_0448.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 449,
+      "file": "chunks/chunk_0449.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 450,
+      "file": "chunks/chunk_0450.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 451,
+      "file": "chunks/chunk_0451.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 452,
+      "file": "chunks/chunk_0452.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 453,
+      "file": "chunks/chunk_0453.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 454,
+      "file": "chunks/chunk_0454.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 5529600,
+      "raw565Bytes": 2770320,
+      "compressedBytes": 113,
+      "b64Bytes": 152
+    },
+    {
+      "index": 455,
+      "file": "chunks/chunk_0455.zst.b64",
+      "frames": 4,
+      "rawRgbaBytes": 2764800,
+      "raw565Bytes": 1385160,
+      "compressedBytes": 69,
+      "b64Bytes": 92
+    }
+  ]
+}
