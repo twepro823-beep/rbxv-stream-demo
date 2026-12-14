@@ -1,56 +1,56 @@
-# RBXV v3 — Streaming de Vídeo no Roblox via `EditableImage` + Parallel Luau
+# RBXV v3 — Roblox Video Streaming via `EditableImage` + Parallel Luau
 
-Sistema open-source de streaming de vídeo para Roblox Engine usando **`EditableImage:WritePixelsBuffer`**, descompressão nativa **`Zstd` (`EncodingService`)**, **Parallel Luau (`Actors`)** e **Dirty-Block Skipping (16×16)** — atingindo **~60 FPS em 640×360 @ 24 fps** sem precisar de `VideoFrame` pago.
+Open-source video streaming system for Roblox Engine using **`EditableImage:WritePixelsBuffer`**, native **`Zstd` decompression (`EncodingService`)**, **Parallel Luau (`Actors`)**, and **16×16 Dirty-Block Skipping** — achieving **~60 FPS at 640×360 @ 24 fps** without paid `VideoFrame` assets.
 
 ---
 
-## Como funciona
+## How It Works
 
 1. **Encoder (`encode.mjs`):**
-   - Converte qualquer vídeo (`.mp4`, `.mov`, `.mkv`, etc.) via `ffmpeg` para frames RGBA e codifica em **RBXV v3 (`RBXV_RGB565_BLOCK_XOR_ZSTD`)**:
-     - **RGB565** (2 bytes/pixel, metade da RAM).
-     - **Deadzone temporal** para eliminar ruído/granulação entre frames.
-     - **Delta-XOR** + **máscara de blocos 16×16** (blocos sem mudança são pulados em O(1)).
-     - **Zstd** por chunk + Base64 (`chunks/chunk_XXXX.zst.b64` + `manifest.json`).
-2. **Servidor Roblox (`VideoStreamServer`):**
-   - Busca cada chunk **uma única vez** via `HttpService` (com deduplicação e cache LRU), decodifica Base64 em C++ e envia aos clientes via `RemoteEvent` com **sub-chunking de 512 KB**.
-   - Sincroniza todos os jogadores no mesmo instante usando `workspace:GetServerTimeNow()`.
-3. **Cliente Roblox (`VideoStreamClient` + 4 `VideoDecodeWorker` Actors):**
-   - 4 `Actor`s em paralelo (`--!native --!optimize 2`) descomprimem Zstd e decodificam suas faixas horizontais de blocos 16×16, atualizando o `EditableImage` com `WritePixelsBuffer`.
-4. **Áudio Sincronizado (`VideoAudio`):**
-   - Mantém o `Sound` alinhado ao relógio global do vídeo (corrigindo drift > `0.15 s`).
+   - Converts any video (`.mp4`, `.mov`, `.mkv`, etc.) via `ffmpeg` to RGBA frames and encodes into **RBXV v3 (`RBXV_RGB565_BLOCK_XOR_ZSTD`)**:
+     - **RGB565** (2 bytes/pixel, 50% less memory than RGBA).
+     - **Temporal deadzone** to suppress compression shimmer/grain between frames.
+     - **Delta-XOR** + **16×16 dirty-block mask** (unchanged 256-pixel blocks are skipped in O(1)).
+     - **Zstd** per chunk + Base64 (`chunks/chunk_XXXX.zst.b64` + `manifest.json`).
+2. **Roblox Server (`VideoStreamServer`):**
+   - Fetches each chunk **once** via `HttpService` (with in-flight deduplication and LRU cache), Base64-decodes in native C++, and streams to clients over `RemoteEvent` with **512 KB sub-chunking**.
+   - Keeps all players synchronized to the exact same frame via `workspace:GetServerTimeNow()`.
+3. **Roblox Client (`VideoStreamClient` + 4 `VideoDecodeWorker` Actors):**
+   - 4 parallel `Actor`s (`--!native --!optimize 2`) decompress Zstd chunks and decode their horizontal 16×16 block strips concurrently, updating `EditableImage` via `WritePixelsBuffer`.
+4. **Synced Audio (`VideoAudio`):**
+   - Keeps `Sound` aligned to the global video clock (auto-correcting drift > `0.15 s`).
 
 ---
 
-## Como usar o Conversor no Windows
+## Using the Converter on Windows
 
-### 1. Instalar dependências (PowerShell ou CMD)
+### 1. Install Dependencies (PowerShell or CMD)
 ```powershell
 winget install OpenJS.NodeJS.LTS
 winget install Gyan.FFmpeg
 winget install Facebook.Zstandard
 ```
-*(Após instalar, feche e abra o terminal/Explorer para atualizar o `PATH`.)*
+*(Restart your terminal/Explorer after installing so `PATH` updates.)*
 
-### 2. Extrair e iniciar a Interface Web
-1. Baixe e extraia **`RBXV-Conversor.zip`** em qualquer pasta (ex.: `C:\RBXV-Conversor`).
-2. Dê duplo clique em **`iniciar.bat`** (ou rode `node server.mjs` no terminal).
-3. O navegador abrirá **`http://127.0.0.1:8765`** automaticamente.
-4. Cole o caminho completo do vídeo no Windows (ex.: `C:\Users\SeuNome\Videos\meu_video.mp4`), escolha a resolução (**480×270** ou **640×360 @ 24 fps**) e clique em **Converter & Gerar Chunks**.
-5. Os arquivos serão gerados em `stream_data/manifest.json` e `stream_data/chunks/`.
+### 2. Extract and Launch the Web UI
+1. Download and extract **`RBXV-Conversor.zip`** to any folder (e.g., `C:\RBXV-Conversor`).
+2. Double-click **`iniciar.bat`** (or run `node server.mjs` in a terminal).
+3. Your browser will open **`http://127.0.0.1:8765`** automatically.
+4. Paste the full path to your video (e.g., `C:\Users\YourName\Videos\video.mp4`), pick a resolution (**480×270** or **640×360 @ 24 fps**), and click **Converter & Gerar Chunks**.
+5. Output files are written to `stream_data/manifest.json` and `stream_data/chunks/`.
 
-### Conversão via linha de comando (Windows / Linux)
+### CLI Conversion (Windows / Linux)
 ```bash
-node encode.mjs "C:\caminho\video.mp4" "./stream_data" 640 360 24 8 6
+node encode.mjs "C:\path\to\video.mp4" "./stream_data" 640 360 24 8 6
 ```
-Parâmetros: `<entrada> <pasta_saida> <largura> <altura> <fps> <frames_por_chunk> <deadzone>`
+Arguments: `<input_path> <output_dir> <width> <height> <fps> <chunk_frames> <deadzone>`
 
 ---
 
-## Como usar no Linux
+## Using the Converter on Linux
 
-1. Garanta que `node`, `ffmpeg` e `zstd` estejam instalados.
-2. Execute:
+1. Make sure `node`, `ffmpeg`, and `zstd` are installed.
+2. Run:
    ```bash
    chmod +x iniciar.sh
    ./iniciar.sh
@@ -58,39 +58,39 @@ Parâmetros: `<entrada> <pasta_saida> <largura> <altura> <fps> <frames_por_chunk
 
 ---
 
-## Como configurar no Roblox Studio (`MTHW_DBG.rbxl`)
+## Roblox Studio Setup (`MTHW_DBG.rbxl`)
 
-1. Abra **`MTHW_DBG.rbxl`** no Roblox Studio.
-2. Em **Home → Game Settings → Security**:
-   - Ative **Allow HTTP Requests**
-   - Ative **Allow Mesh / Image APIs** (obrigatório para `EditableImage`)
-3. Abra **`ReplicatedStorage.VideoStreamConfig`** e ajuste `BaseUrl`:
+1. Open **`MTHW_DBG.rbxl`** in Roblox Studio.
+2. Go to **Home → Game Settings → Security**:
+   - Enable **Allow HTTP Requests**
+   - Enable **Allow Mesh / Image APIs** (required for `EditableImage`)
+3. Open **`ReplicatedStorage.VideoStreamConfig`** and set `BaseUrl`:
 
-   - **Teste local no Studio (usando o servidor do conversor):**
+   - **Local Studio testing (using the converter's local server):**
      ```lua
      BaseUrl = "http://127.0.0.1:8765",
      Headers = {},
      ```
-   - **Usando vídeos já hospedados neste repositório (`raw.githubusercontent.com`):**
+   - **Pre-hosted videos in this repository (`raw.githubusercontent.com`):**
      ```lua
      BaseUrl = "https://raw.githubusercontent.com/twepro823-beep/rbxv-stream-demo/main/videos/kid-cudi-day-n-nite",
      Headers = {},
      ```
-     *(Ou `.../videos/ibWzjJinwdK0aTT`)*
-   - **Hospedando seu próprio vídeo no GitHub:** crie um repositório público, suba `manifest.json` e a pasta `chunks/` (ou dentro de `videos/nome-do-video/`) e aponte `BaseUrl` para `https://raw.githubusercontent.com/<usuario>/<repo>/main/...`.
+     *(Or `.../videos/ibWzjJinwdK0aTT`)*
+   - **Hosting your own video on GitHub:** create a public repository, push `manifest.json` and `chunks/` (or under `videos/your-video/`), and point `BaseUrl` to `https://raw.githubusercontent.com/<user>/<repo>/main/...`.
 
 ---
 
-## Áudio Sincronizado (Opcional)
+## Synced Audio (Optional)
 
-No `VideoStreamConfig`:
+In `VideoStreamConfig`:
 ```lua
-AudioId = "rbxasset://sounds/seu_audio.ogg", -- ou "rbxassetid://SEU_ID" para jogo publicado
+AudioId = "rbxasset://sounds/your_audio.ogg", -- or "rbxassetid://YOUR_ID" for published games
 AudioVolume = 0.7,
 ```
-- **Teste local no Studio (`rbxasset://`):** o Roblox `Sound` aceita `.ogg` e `.mp3` (não `.m4a`). Converta com:
+- **Local Studio testing (`rbxasset://`):** Roblox `Sound` supports `.ogg` and `.mp3` (not `.m4a`). Convert with:
   ```bash
-  ffmpeg -i audio.m4a -c:a libvorbis -q:a 6 seu_audio.ogg
+  ffmpeg -i audio.m4a -c:a libvorbis -q:a 6 your_audio.ogg
   ```
-  e coloque na pasta `content/sounds/` da versão do Roblox Studio (no Windows: `%LOCALAPPDATA%\Roblox\Versions\<versao>\content\sounds\`).
-- **Jogo publicado:** suba o áudio na Creator Store e use `rbxassetid://<id>`.
+  and place it in your Roblox Studio version's `content/sounds/` folder (on Windows: `%LOCALAPPDATA%\Roblox\Versions\<version>\content\sounds\`).
+- **Published games:** upload the audio to the Creator Store and use `rbxassetid://<id>`.
