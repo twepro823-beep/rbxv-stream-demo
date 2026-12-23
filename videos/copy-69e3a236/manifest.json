@@ -1,0 +1,173 @@
+{
+  "version": 3,
+  "codec": "RBXV_RGB565_BLOCK_XOR_ZSTD",
+  "width": 640,
+  "height": 360,
+  "fps": 24,
+  "chunkFrames": 8,
+  "deadzone": 6,
+  "blockSize": 16,
+  "blocksX": 40,
+  "blocksY": 23,
+  "totalBlocks": 920,
+  "frameStride": 461720,
+  "totalFrames": 124,
+  "duration": 5.166666666666667,
+  "chunkCount": 16,
+  "frameBytesRgba": 921600,
+  "frameBytes565": 460800,
+  "stats": {
+    "totalRawRgbaBytes": 114278400,
+    "totalCompressedBytes": 8311199,
+    "totalB64Bytes": 11081624,
+    "compressionRatio": 13.75,
+    "avgBitrateKbps": 12869,
+    "avgChunkKb": 507.3
+  },
+  "chunks": [
+    {
+      "index": 0,
+      "file": "chunks/chunk_0000.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 464849,
+      "b64Bytes": 619800
+    },
+    {
+      "index": 1,
+      "file": "chunks/chunk_0001.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 595555,
+      "b64Bytes": 794076
+    },
+    {
+      "index": 2,
+      "file": "chunks/chunk_0002.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 531773,
+      "b64Bytes": 709032
+    },
+    {
+      "index": 3,
+      "file": "chunks/chunk_0003.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 533748,
+      "b64Bytes": 711664
+    },
+    {
+      "index": 4,
+      "file": "chunks/chunk_0004.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 582250,
+      "b64Bytes": 776336
+    },
+    {
+      "index": 5,
+      "file": "chunks/chunk_0005.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 534899,
+      "b64Bytes": 713200
+    },
+    {
+      "index": 6,
+      "file": "chunks/chunk_0006.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 504331,
+      "b64Bytes": 672444
+    },
+    {
+      "index": 7,
+      "file": "chunks/chunk_0007.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 577231,
+      "b64Bytes": 769644
+    },
+    {
+      "index": 8,
+      "file": "chunks/chunk_0008.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 556497,
+      "b64Bytes": 741996
+    },
+    {
+      "index": 9,
+      "file": "chunks/chunk_0009.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 543223,
+      "b64Bytes": 724300
+    },
+    {
+      "index": 10,
+      "file": "chunks/chunk_0010.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 580594,
+      "b64Bytes": 774128
+    },
+    {
+      "index": 11,
+      "file": "chunks/chunk_0011.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 529418,
+      "b64Bytes": 705892
+    },
+    {
+      "index": 12,
+      "file": "chunks/chunk_0012.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 578030,
+      "b64Bytes": 770708
+    },
+    {
+      "index": 13,
+      "file": "chunks/chunk_0013.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 579495,
+      "b64Bytes": 772660
+    },
+    {
+      "index": 14,
+      "file": "chunks/chunk_0014.zst.b64",
+      "frames": 8,
+      "rawRgbaBytes": 7372800,
+      "raw565Bytes": 3693760,
+      "compressedBytes": 526900,
+      "b64Bytes": 702536
+    },
+    {
+      "index": 15,
+      "file": "chunks/chunk_0015.zst.b64",
+      "frames": 4,
+      "rawRgbaBytes": 3686400,
+      "raw565Bytes": 1846880,
+      "compressedBytes": 92406,
+      "b64Bytes": 123208
+    }
+  ]
+}
